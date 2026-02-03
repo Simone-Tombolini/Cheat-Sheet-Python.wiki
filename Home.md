@@ -1,39 +1,36 @@
-# Progetto Python Cheat Sheet
+# Python Cheat Sheet – Wiki
 
-## Panoramica
-Questo progetto è una **Cheat Sheet di Python** pensata per fornire **accesso rapido a snippet di codice, esempi e pattern comuni**.  
-L’obiettivo è aiutare gli sviluppatori a ricordare subito sintassi e buone pratiche, senza dover consultare documentazione lunga o dispersiva.
+## Introduzione
+Questo repository contiene una **Cheat Sheet di Python** pensata per offrire **accesso rapido a sintassi, esempi e pattern comuni**.
 
-## Scopo
-La cheat sheet funziona come un **hub di riferimento veloce**:
-- Riduce il context switching durante la scrittura del codice
-- Offre esempi pronti all’uso
-- Accelera apprendimento e problem solving
-- Funziona come una base di conoscenza leggera
+Il progetto nasce come strumento pratico da tenere aperto mentre si programma, evitando di perdere tempo cercando nella documentazione ufficiale.
 
-## Struttura del progetto
-Tutti i file del progetto sono volutamente semplici e modulari.
+## Obiettivo del progetto
+Gli obiettivi principali sono:
+- Velocizzare lo sviluppo
+- Ridurre il context switching
+- Fornire esempi chiari e immediati
+- Funzionare come promemoria rapido di sintassi Python
 
-- Ogni file è dedicato a uno **specifico argomento o funzionalità** (es. strutture dati, cicli, funzioni, librerie)
-- Il codice è scritto per essere **leggibile e facilmente copiabile**
-- Gli esempi sono **minimali ma pratici**, senza complessità inutili
+Non sostituisce la documentazione ufficiale, ma la **affianca con riferimenti concreti e pronti all’uso**.
 
-## File e utilizzo
-Ogni file nel repository serve a uno o più di questi scopi:
-- Fornire **esempi funzionanti**
-- Mostrare **casi d’uso comuni**
-- Consentire **accesso rapido a codice usato frequentemente**
-- Agire come promemoria di sintassi e pattern
+## Contenuto della repository
+La repository include:
+- Una versione **PDF** della cheat sheet, pronta all’uso
+- Una versione **DOCX**, modificabile e personalizzabile
 
-Sei incoraggiato a:
-- Aprire i file direttamente mentre programmi
-- Copiare gli snippet quando necessario
-- Estendere i file con esempi personali
+Entrambi i formati contengono lo stesso materiale.
 
-## Pubblico di riferimento
-- Principianti che stanno imparando Python
-- Sviluppatori che vogliono promemoria rapidi
-- Chi preferisce esempi pratici alla teoria
+## Struttura della Wiki
+La Wiki è divisa in sezioni tematiche, ognuna dedicata a un aspetto specifico di Python:
+- Basics
+- Data Structures
+- Control Flow
+- Functions
+- Utilities & Tips
 
 ## Filosofia
-- Pratico
+- Pratico prima di tutto
+- Esempi invece di teoria
+- Velocità invece di completezza
+- Chiarezza sopra ogni cosa
