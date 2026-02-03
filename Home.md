@@ -1,43 +1,39 @@
-# Python Cheat Sheet Project
+# Progetto Python Cheat Sheet
 
-## Overview
-This project is a **Python Cheat Sheet** designed to provide **quick access to code snippets, examples, and common patterns**.  
-Its goal is to help developers recall syntax and best practices instantly, without digging through long documentation.
+## Panoramica
+Questo progetto è una **Cheat Sheet di Python** pensata per fornire **accesso rapido a snippet di codice, esempi e pattern comuni**.  
+L’obiettivo è aiutare gli sviluppatori a ricordare subito sintassi e buone pratiche, senza dover consultare documentazione lunga o dispersiva.
 
-## Purpose
-The cheat sheet acts as a **fast reference hub**:
-- Reduce context switching while coding
-- Offer ready-to-use examples
-- Speed up learning and problem-solving
-- Serve as a lightweight knowledge base
+## Scopo
+La cheat sheet funziona come un **hub di riferimento veloce**:
+- Riduce il context switching durante la scrittura del codice
+- Offre esempi pronti all’uso
+- Accelera apprendimento e problem solving
+- Funziona come una base di conoscenza leggera
 
-## Project Structure
-All files in the project are intentionally simple and modular.
+## Struttura del progetto
+Tutti i file del progetto sono volutamente semplici e modulari.
 
-- Each file focuses on a **specific topic or feature** (e.g. data structures, loops, functions, libraries)
-- Code is written to be **readable and copy-paste friendly**
-- Examples are **minimal but practical**, avoiding unnecessary complexity
+- Ogni file è dedicato a uno **specifico argomento o funzionalità** (es. strutture dati, cicli, funzioni, librerie)
+- Il codice è scritto per essere **leggibile e facilmente copiabile**
+- Gli esempi sono **minimali ma pratici**, senza complessità inutili
 
-## Files and Usage
-Every file in the repository serves one or more of these purposes:
-- Provide **working examples**
-- Show **common use cases**
-- Enable **quick access to frequently used code**
-- Act as a reminder of syntax and patterns
+## File e utilizzo
+Ogni file nel repository serve a uno o più di questi scopi:
+- Fornire **esempi funzionanti**
+- Mostrare **casi d’uso comuni**
+- Consentire **accesso rapido a codice usato frequentemente**
+- Agire come promemoria di sintassi e pattern
 
-You are encouraged to:
-- Open files directly while coding
-- Copy snippets as needed
-- Extend files with your own examples
+Sei incoraggiato a:
+- Aprire i file direttamente mentre programmi
+- Copiare gli snippet quando necessario
+- Estendere i file con esempi personali
 
-## Target Audience
-- Beginners learning Python
-- Developers who want fast reminders
-- Anyone who prefers examples over theory
+## Pubblico di riferimento
+- Principianti che stanno imparando Python
+- Sviluppatori che vogliono promemoria rapidi
+- Chi preferisce esempi pratici alla teoria
 
-## Philosophy
-- Practical over verbose
-- Examples over explanations
-- Speed over completeness
-
-This project is not meant to replace official documentation, but to **complement it with instant, real-world references**.
+## Filosofia
+- Pratico
